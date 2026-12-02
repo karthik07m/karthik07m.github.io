@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mani Karthik Bollimuntha · Web &amp; Android App Developer</title>
+<meta name="description" content="Mani Karthik Bollimuntha, web and Android app developer. Builder of Coinly, Visa Sage, AppianVerse and Dotkin.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='800' fill='%23fff' text-anchor='middle'%3EMK%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://karthik07m.github.io/">
+<meta property="og:title" content="Mani Karthik Bollimuntha · Web &amp; Android App Developer">
+<meta property="og:description" content="I build websites and Android apps people use. Builder of AppianVerse, Dotkin, Coinly and Visa Sage.">
+<meta property="og:image" content="https://karthik07m.github.io/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fafaf9; --surface: #fff; --ink: #0c0a09; --muted: #57534e; --faint: #a8a29e;
+    --line: #e7e5e4; --accent: #4f46e5; --accent-soft: #eef2ff;
+    --radius: 18px; --max: 1120px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0c0a09; --surface: #171412; --ink: #fafaf9; --muted: #a8a29e; --faint: #78716c;
+      --line: #292524; --accent: #818cf8; --accent-soft: #1e1b4b;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body { font: 16px/1.6 Inter, system-ui, sans-serif; background: var(--bg); color: var(--ink); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+
+  /* nav */
+  nav { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(12px); background: color-mix(in srgb, var(--bg) 80%, transparent); border-bottom: 1px solid var(--line); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-weight: 800; text-decoration: none; letter-spacing: -.02em; }
+  .logo span { color: var(--accent); }
+  nav ul { display: flex; gap: 28px; list-style: none; padding: 0; }
+  nav ul a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500; }
+  nav ul a:hover { color: var(--ink); }
+  @media (max-width: 640px) { nav ul { display: none; } }
+
+  /* hero */
+  .hero { padding-top: 112px; padding-bottom: 88px; }
+  .hero h1 { font-size: clamp(42px, 7vw, 80px); line-height: 1.02; letter-spacing: -.045em; font-weight: 800; margin: 18px 0 24px; max-width: 14ch; }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero p { font-size: 19px; color: var(--muted); max-width: 60ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 999px; font-weight: 600; font-size: 15px; text-decoration: none; border: 1px solid var(--line); background: var(--surface); transition: transform .15s, border-color .15s; }
+  .btn:hover { transform: translateY(-1px); border-color: var(--faint); }
+  .btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-top: 72px; }
+  .stats div { background: var(--surface); padding: 22px 24px; }
+  .stats b { display: block; font-size: 28px; letter-spacing: -.03em; }
+  .stats span { color: var(--muted); font-size: 14px; }
+  @media (max-width: 720px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+
+  section { padding: 88px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: clamp(30px, 4vw, 44px); letter-spacing: -.035em; line-height: 1.1; margin: 12px 0 48px; max-width: 22ch; }
+
+  /* projects */
+  .projects { display: grid; gap: 28px; }
+  .project { display: grid; grid-template-columns: 1.25fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; text-decoration: none; transition: border-color .2s, box-shadow .2s; }
+  .project:hover { border-color: var(--faint); box-shadow: 0 24px 60px -30px rgba(0,0,0,.35); }
+  .project:nth-child(even) { grid-template-columns: 1fr 1.25fr; }
+  .project:nth-child(even) .shot { order: 2; }
+  .shot { position: relative; background: var(--tint, #111); padding: 28px 28px 0; display: flex; align-items: flex-end; min-height: 320px; overflow: hidden; }
+  .shot img { border-radius: 12px 12px 0 0; box-shadow: 0 -8px 40px rgba(0,0,0,.35); transition: transform .4s ease; }
+  .project:hover .shot img { transform: translateY(-6px); }
+  .shot.contain { align-items: center; padding: 28px; }
+  .shot.contain img { border-radius: 10px; }
+  .info { padding: 40px; display: flex; flex-direction: column; }
+  .info .top { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .info .top img { width: 40px; height: 40px; border-radius: 10px; }
+  .info h3 { font-size: 28px; letter-spacing: -.03em; line-height: 1.1; }
+  .info .kind { color: var(--muted); font-size: 14px; }
+  .info p { color: var(--muted); margin-bottom: 20px; }
+  .info p strong { color: var(--ink); }
+  .info code { font-family: "JetBrains Mono", monospace; font-size: .9em; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 28px; }
+  .tags span { font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+  .visit { margin-top: auto; font-weight: 600; font-size: 15px; color: var(--ink); }
+  .visit::after { content: " →"; transition: margin .2s; }
+  .project:hover .visit::after { margin-left: 4px; }
+  @media (max-width: 860px) {
+    .project, .project:nth-child(even) { grid-template-columns: 1fr; }
+    .project:nth-child(even) .shot { order: 0; }
+    .shot { min-height: 0; }
+    .info { padding: 28px; }
+  }
+
+  /* skills */
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+  .card h4 { font-size: 15px; margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chips span { font-size: 13px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
+  .card .sub { color: var(--muted); font-size: 14px; }
+
+  /* contact + footer */
+  #contact p { color: var(--muted); font-size: 19px; max-width: 52ch; margin-top: -24px; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--faint); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: var(--ink); }
+
+
+  .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; } * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Mani Karthik Bollimuntha<span>.</span></a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://karthik07m.github.io/my_resume/" target="_blank" rel="noopener">Résumé</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+  <header class="hero wrap">
+    <div class="mono">Web &amp; Android developer</div>
+    <h1>I build websites and <em>Android apps</em> people use.</h1>
+    <p>I take products from idea to launch: full-stack websites on React and Next.js, and Android apps in Flutter published on Google Play, with AI features built in. I design, build, ship and maintain them myself.</p>
+    <div class="actions">
+      <a class="btn primary" href="#work">See my work</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <div class="stats">
+      <div><b>5</b><span>Products launched and live</span></div>
+      <div><b>1.5K+</b><span>Monthly views on AppianVerse</span></div>
+      <div><b>4</b><span>Apps with AI features built in</span></div>
+      <div><b>1K+</b><span>Real users on Google Play</span></div>
+    </div>
+  </header>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="mono">Selected work</div>
+      <h2>Products I've designed, built and launched.</h2>
+      <div class="projects">
+
+        <a class="project reveal" href="https://appianverse.com" target="_blank" rel="noopener">
+          <div class="shot" style="--tint: linear-gradient(135deg,#312e81,#1e1b4b)"><img src="img/appianverse.jpg" alt="AppianVerse homepage" loading="lazy"></div>
+          <div class="info">
+            <div class="top"><div><h3>AppianVerse</h3><div class="kind">Web app · 2025</div></div></div>
+            <p>A full-stack interview-prep website with <strong>1,550–2,000 monthly views</strong>. I built it, run its SEO and keep it maintained: JSON-LD structured data, a 250+ page sitemap, Open Graph images, <code>llms.txt</code> for AI search, and Search Console monitoring. Its AI mock interviewer uses RAG over vector search in Supabase, with Claude asking the questions.</p>
+            <div class="tags"><span>Next.js</span><span>React</span><span>SEO</span><span>Supabase</span><span>pgvector RAG</span><span>Claude</span><span>Vercel</span><span>Cloudflare</span></div>
+            <span class="visit">appianverse.com</span>
+          </div>
+        </a>
+
+        <a class="project reveal" href="https://karthik07m.github.io/my_resume/?view=anime" target="_blank" rel="noopener">
+          <div class="shot" style="--tint: linear-gradient(135deg,#14532d,#020617)"><img src="img/resume.jpg" alt="Anime version of the résumé website with Dragon Balls and a Kamehameha title" loading="lazy"></div>
+          <div class="info">
+            <div class="top"><div><h3>Interactive résumé</h3><div class="kind">Website · 2026</div></div></div>
+            <p>My résumé as a website, in two versions. Visitors choose on arrival: a clean professional layout, or an anime-themed version with Dragon Ball, Naruto and One Piece references and a few boss fights. Both offer the résumé as a PDF or <code>.docx</code> download.</p>
+            <div class="tags"><span>Next.js</span><span>React</span><span>Tailwind CSS</span><span>Framer Motion</span><span>Three.js</span><span>GitHub Pages</span></div>
+            <span class="visit">View the résumé</span>
+          </div>
+        </a>
+
+        <a class="project reveal" href="https://karthik07m.github.io/dotkin-site/" target="_blank" rel="noopener">
+          <div class="shot" style="--tint: linear-gradient(135deg,#78350f,#1c1917)"><img src="img/dotkin.jpg" alt="Dotkin website" loading="lazy"></div>
+          <div class="info">
+            <div class="top"><div><h3>Dotkin</h3><div class="kind">Desktop app · 2026</div></div></div>
+            <p>An AI-coached focus tracker for macOS, Windows and Linux. Runs your day as short timed blocks, then the Claude API reads your own log to give personal coaching and morning briefings, with a floating desktop companion called DOT.</p>
+            <div class="tags"><span>Electron</span><span>JavaScript</span><span>Claude API</span><span>Local-first</span></div>
+            <span class="visit">Visit the Dotkin site</span>
+          </div>
+        </a>
+
+        <a class="project reveal" href="https://karthik07m.github.io/coinly/" target="_blank" rel="noopener">
+          <div class="shot" style="--tint: linear-gradient(135deg,#14532d,#052e16)"><img src="img/coinly.jpg" alt="Coinly website" loading="lazy"></div>
+          <div class="info">
+            <div class="top"><img src="img/coinly-icon.png" alt=""><div><h3>Coinly</h3><div class="kind">Android app · 2026</div></div></div>
+            <p>A private, offline-first budget and expense tracker. Accounts, budgets, recurring bills, debts, goals, on-device receipt scanning and an AI assistant backed by a Supabase Edge Function. Records stay on the phone.</p>
+            <div class="tags"><span>Flutter</span><span>SQLite</span><span>ML Kit</span><span>Supabase Edge Functions</span><span>Google Drive API</span></div>
+            <span class="visit">Website &amp; Google Play</span>
+          </div>
+        </a>
+
+        <a class="project reveal" href="https://play.google.com/store/apps/details?id=com.manikarthik.visasage" target="_blank" rel="noopener">
+          <div class="shot contain" style="--tint: linear-gradient(135deg,#166534,#0f766e)"><img src="img/visasage-shots.png" alt="Visa Sage app screens" loading="lazy"></div>
+          <div class="info">
+            <div class="top"><img src="img/visasage-icon.png" alt=""><div><h3>Visa Sage</h3><div class="kind">Android app · 2022</div></div></div>
+            <p>A guide to US F1 visa requirements with 500+ past interview experiences, approval analytics, an auto-generated document checklist and an AI mock visa interview. 1K+ installs, 4.2★, still maintained.</p>
+            <div class="tags"><span>Flutter</span><span>Firebase</span><span>Firestore</span><span>AI interview</span></div>
+            <span class="visit">Google Play</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="mono">Toolkit</div>
+      <h2>What I work with.</h2>
+      <div class="skills">
+        <div class="card reveal"><h4>Websites</h4><div class="chips"><span>React</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>Tailwind CSS</span><span>HTML / CSS</span><span>SEO</span></div></div>
+        <div class="card reveal"><h4>Android apps</h4><div class="chips"><span>Flutter</span><span>Dart</span><span>Material You</span><span>SQLite</span><span>ML Kit</span><span>Google Play publishing</span></div></div>
+        <div class="card reveal"><h4>Backend &amp; data</h4><div class="chips"><span>Supabase / Postgres</span><span>Edge Functions</span><span>Firebase Auth</span><span>Firestore</span><span>MySQL</span><span>REST APIs</span></div></div>
+        <div class="card reveal"><h4>Cloud &amp; AI</h4><div class="chips"><span>Vercel</span><span>Cloudflare</span><span>GitHub Pages</span><span>Claude API</span><span>RAG / pgvector</span><span>Electron</span><span>Git</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="mono">Contact</div>
+      <h2>Have a product to build? Let's talk.</h2>
+      <p>I'm open to freelance work and full-time roles building websites and Android apps. Email is the fastest way to reach me.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:manikarthik@live.com">Email me</a>
+        <a class="btn" href="https://karthik07m.github.io/my_resume/" target="_blank" rel="noopener">Résumé</a>
+        <a class="btn" href="https://github.com/karthik07m" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/mani-karthik-bollimuntha-b30268b7/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Mani Karthik Bollimuntha · Designed and built by hand.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+
+<script>
+
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add("in"), io.unobserve(e.target))), { threshold: .12 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
