@@ -3,17 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mani Karthik Bollimuntha · Web &amp; Android App Developer</title>
-<meta name="description" content="Mani Karthik Bollimuntha, web and Android app developer. Builder of Coinly, Visa Sage, AppianVerse and Dotkin.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f46e5'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='28' font-weight='800' fill='%23fff' text-anchor='middle'%3EMK%3C/text%3E%3C/svg%3E">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://karthik07m.github.io/">
-<meta property="og:title" content="Mani Karthik Bollimuntha · Web &amp; Android App Developer">
-<meta property="og:description" content="I build websites and Android apps people use. Builder of AppianVerse, Dotkin, Coinly and Visa Sage.">
-<meta property="og:image" content="https://karthik07m.github.io/img/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<title>Portfolio · Websites, Android &amp; Desktop Apps</title>
+<meta name="description" content="Independent developer building websites, Android apps and desktop apps. Builder of AppianVerse, Dotkin, Coinly, Visa Sage and Byte Broom.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -45,13 +36,7 @@
   nav ul { display: flex; gap: 28px; list-style: none; padding: 0; }
   nav ul a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500; }
   nav ul a:hover { color: var(--ink); }
-  .menu-btn { display: none; background: none; border: 0; padding: 10px; margin-right: -10px; color: var(--ink); cursor: pointer; }
-  @media (max-width: 640px) {
-    .menu-btn { display: block; }
-    nav ul { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 8px 24px 16px; background: var(--bg); border-bottom: 1px solid var(--line); }
-    nav.open ul { display: flex; }
-    nav ul a { display: block; padding: 12px 0; font-size: 17px; }
-  }
+  @media (max-width: 640px) { nav ul { gap: 18px; } }
 
   /* hero */
   .hero { padding-top: 112px; padding-bottom: 88px; }
@@ -89,7 +74,6 @@
   .info .kind { color: var(--muted); font-size: 14px; }
   .info p { color: var(--muted); margin-bottom: 20px; }
   .info p strong { color: var(--ink); }
-  .info code { font-family: "JetBrains Mono", monospace; font-size: .9em; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 28px; }
   .tags span { font-size: 12px; font-weight: 500; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
   .visit { margin-top: auto; font-weight: 600; font-size: 15px; color: var(--ink); }
@@ -102,20 +86,13 @@
     .info { padding: 28px; }
   }
 
-  /* skills */
+  /* services */
   .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
   .card h4 { font-size: 15px; margin-bottom: 14px; }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
   .chips span { font-size: 13px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); }
-  .card .sub { color: var(--muted); font-size: 14px; }
-
-  /* contact + footer */
-  #contact p { color: var(--muted); font-size: 19px; max-width: 52ch; margin-top: -24px; }
-  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--faint); font-size: 14px; }
-  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
-  footer a { text-decoration: none; }
-  footer a:hover { color: var(--ink); }
+  .card p { color: var(--muted); font-size: 15px; margin-bottom: 16px; }
 
 
   .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
@@ -127,29 +104,28 @@
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top">Mani Karthik Bollimuntha<span>.</span></a>
-    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <ul id="nav-links">
+    <a class="logo" href="#top">Portfolio<span>.</span></a>
+    <ul>
       <li><a href="#work">Work</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>    </ul>
+      <li><a href="#services">Services</a></li>
+    </ul>
   </div>
 </nav>
 
 <main id="top">
   <header class="hero wrap">
-    <div class="mono">Web &amp; Android developer</div>
-    <h1>I build websites and <em>Android apps</em> people use.</h1>
-    <p>I take products from idea to launch: full-stack websites on React and Next.js, and Android apps in Flutter published on Google Play, with AI features built in. I design, build, ship and maintain them myself.</p>
+    <div class="mono">Independent product developer</div>
+    <h1>I build websites and apps <em>people actually use.</em></h1>
+    <p>Five products live today, across the web, Android and desktop. I take each one from idea to launch on my own: design, code, AI features, launch, and the upkeep after.</p>
     <div class="actions">
       <a class="btn primary" href="#work">See my work</a>
-      <a class="btn" href="#contact">Get in touch</a>
+      <a class="btn" href="#services">What I can build</a>
     </div>
     <div class="stats">
       <div><b>5</b><span>Products launched and live</span></div>
-      <div><b>1.5K+</b><span>Monthly views on AppianVerse</span></div>
-      <div><b>4</b><span>Apps with AI features built in</span></div>
-      <div><b>1K+</b><span>Downloads on Google Play</span></div>
+      <div><b>1K+</b><span>App installs on Google Play</span></div>
+      <div><b>4+ yrs</b><span>Shipping and maintaining apps</span></div>
+      <div><b>Solo</b><span>Design, build, launch and upkeep</span></div>
     </div>
   </header>
 
@@ -158,106 +134,74 @@
       <div class="mono">Selected work</div>
       <h2>Products I've designed, built and launched.</h2>
       <div class="projects">
-
         <a class="project reveal" href="https://appianverse.com" target="_blank" rel="noopener">
           <div class="shot" style="--tint: linear-gradient(135deg,#312e81,#1e1b4b)"><img src="img/appianverse.jpg" alt="AppianVerse homepage" loading="lazy"></div>
           <div class="info">
-            <div class="top"><div><h3>AppianVerse</h3><div class="kind">Web app · 2025</div></div></div>
-            <p>A full-stack interview-prep website with <strong>1,550–2,000 monthly views</strong>. I built it, run its SEO and keep it maintained: JSON-LD structured data, a 250+ page sitemap, Open Graph images, <code>llms.txt</code> for AI search, and Search Console monitoring. Its AI mock interviewer uses RAG over vector search in Supabase, with Claude asking the questions.</p>
-            <div class="tags"><span>Next.js</span><span>React</span><span>SEO</span><span>Supabase</span><span>pgvector RAG</span><span>Claude</span><span>Vercel</span><span>Cloudflare</span></div>
-            <span class="visit">appianverse.com</span>
+            <div class="top"><div><h3>AppianVerse</h3><div class="kind">Website · 2025</div></div></div>
+            <p>An interview-prep website for developers who work with Appian, a business-software platform used by large companies and government agencies. It gets <strong>1,550–2,000 views a month</strong> through search, using SEO I set up and keep up myself. Visitors practise with real questions, flashcards and an AI mock interviewer.</p>
+            <div class="tags"><span>Next.js</span><span>React</span><span>Supabase</span><span>SEO</span><span>AI (Claude)</span><span>Vercel</span></div>
+            <span class="visit">Visit website</span>
           </div>
         </a>
-
-        <a class="project reveal" href="https://karthik07m.github.io/my_resume/?view=anime" target="_blank" rel="noopener">
-          <div class="shot" style="--tint: linear-gradient(135deg,#14532d,#020617)"><img src="img/resume.jpg" alt="Anime version of the résumé website with Dragon Balls and a Kamehameha title" loading="lazy"></div>
-          <div class="info">
-            <div class="top"><div><h3>Interactive résumé</h3><div class="kind">Website · 2026</div></div></div>
-            <p>My résumé as a website, in two versions. Visitors choose on arrival: a clean professional layout, or an anime-themed version with Dragon Ball, Naruto and One Piece references and a few boss fights. Both offer the résumé as a PDF or <code>.docx</code> download.</p>
-            <div class="tags"><span>Next.js</span><span>React</span><span>Tailwind CSS</span><span>Framer Motion</span><span>Three.js</span><span>GitHub Pages</span></div>
-            <span class="visit">View the résumé</span>
-          </div>
-        </a>
-
         <a class="project reveal" href="https://karthik07m.github.io/dotkin-site/" target="_blank" rel="noopener">
           <div class="shot" style="--tint: linear-gradient(135deg,#78350f,#1c1917)"><img src="img/dotkin.jpg" alt="Dotkin website" loading="lazy"></div>
           <div class="info">
             <div class="top"><div><h3>Dotkin</h3><div class="kind">Desktop app · 2026</div></div></div>
-            <p>An AI-coached focus tracker for macOS, Windows and Linux. Runs your day as short timed blocks, then the Claude API reads your own log to give personal coaching and morning briefings, with a floating desktop companion called DOT.</p>
-            <div class="tags"><span>Electron</span><span>JavaScript</span><span>Claude API</span><span>Local-first</span></div>
-            <span class="visit">Visit the Dotkin site</span>
+            <p>A focus timer for Mac, Windows and Linux that runs your day as short work blocks, one task at a time. An AI coach reads your own history and tells you what actually helps you focus, such as which block length you finish.</p>
+            <div class="tags"><span>Electron</span><span>JavaScript</span><span>AI (Claude)</span><span>Works offline</span></div>
+            <span class="visit">Visit website</span>
           </div>
         </a>
-
         <a class="project reveal" href="https://karthik07m.github.io/coinly/" target="_blank" rel="noopener">
           <div class="shot" style="--tint: linear-gradient(135deg,#14532d,#052e16)"><img src="img/coinly.jpg" alt="Coinly website" loading="lazy"></div>
           <div class="info">
             <div class="top"><img src="img/coinly-icon.png" alt=""><div><h3>Coinly</h3><div class="kind">Android app · 2026</div></div></div>
-            <p>A private, offline-first budget and expense tracker. Accounts, budgets, recurring bills, debts, goals, on-device receipt scanning and an AI assistant backed by a Supabase Edge Function. Records stay on the phone.</p>
-            <div class="tags"><span>Flutter</span><span>SQLite</span><span>ML Kit</span><span>Supabase Edge Functions</span><span>Google Drive API</span></div>
-            <span class="visit">Website &amp; Google Play</span>
+            <p>A budget and expense tracker that keeps your money records on your phone, not in the cloud. Track accounts, budgets and bills, scan receipts, or type “coffee 150” and the AI assistant logs it for you.</p>
+            <div class="tags"><span>Flutter</span><span>SQLite</span><span>Receipt scanning</span><span>AI assistant</span></div>
+            <span class="visit">Visit website</span>
           </div>
         </a>
-
         <a class="project reveal" href="https://play.google.com/store/apps/details?id=com.manikarthik.visasage" target="_blank" rel="noopener">
           <div class="shot contain" style="--tint: linear-gradient(135deg,#166534,#0f766e)"><img src="img/visasage-shots.png" alt="Visa Sage app screens" loading="lazy"></div>
           <div class="info">
             <div class="top"><img src="img/visasage-icon.png" alt=""><div><h3>Visa Sage</h3><div class="kind">Android app · 2022</div></div></div>
-            <p>A guide to US F1 visa requirements with 500+ past interview experiences, approval analytics, an auto-generated document checklist and an AI mock visa interview. 1K+ installs, 4.2★, still maintained.</p>
-            <div class="tags"><span>Flutter</span><span>Firebase</span><span>Firestore</span><span>AI interview</span></div>
-            <span class="visit">Google Play</span>
+            <p>Helps international students prepare for the US student (F1) visa interview. <strong>1K+ installs and a 4.2★ rating</strong>: students read 500+ real interview stories, follow a document checklist and practise with an AI mock interview.</p>
+            <div class="tags"><span>Flutter</span><span>Firebase</span><span>AI interview</span></div>
+            <span class="visit">Get it on Google Play</span>
           </div>
         </a>
-
+        <a class="project reveal" href="https://karthik07m.github.io/byte-broom/" target="_blank" rel="noopener">
+          <div class="shot" style="--tint: linear-gradient(135deg,#0e7490,#1e3a8a)"><img src="img/bytebroom.jpg" alt="Byte Broom website" loading="lazy"></div>
+          <div class="info">
+            <div class="top"><div><h3>Byte Broom</h3><div class="kind">Mac app · 2026</div></div></div>
+            <p>Shows what's filling the mysterious “System Data” on a Mac, in plain words, and marks what's safe to delete. Free, works offline, and moves files to the Trash so nothing is lost by mistake.</p>
+            <div class="tags"><span>Swift</span><span>SwiftUI</span><span>macOS</span><span>Works offline</span></div>
+            <span class="visit">Visit website</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
 
-
-  <section id="skills">
+  <section id="services">
     <div class="wrap">
-      <div class="mono">Toolkit</div>
-      <h2>What I work with.</h2>
+      <div class="mono">What I can build for you</div>
+      <h2>From idea to a live product.</h2>
       <div class="skills">
-        <div class="card reveal"><h4>Websites</h4><div class="chips"><span>React</span><span>Next.js</span><span>TypeScript</span><span>JavaScript</span><span>Tailwind CSS</span><span>HTML / CSS</span><span>SEO</span></div></div>
-        <div class="card reveal"><h4>Android apps</h4><div class="chips"><span>Flutter</span><span>Dart</span><span>Material You</span><span>SQLite</span><span>ML Kit</span><span>Google Play publishing</span></div></div>
-        <div class="card reveal"><h4>Backend &amp; data</h4><div class="chips"><span>Supabase / Postgres</span><span>Edge Functions</span><span>Firebase Auth</span><span>Firestore</span><span>MySQL</span><span>REST APIs</span></div></div>
-        <div class="card reveal"><h4>Cloud &amp; AI</h4><div class="chips"><span>Vercel</span><span>Cloudflare</span><span>GitHub Pages</span><span>Claude API</span><span>RAG / pgvector</span><span>Electron</span><span>Git</span></div></div>
+        <div class="card reveal"><h4>Websites &amp; web apps</h4><p>Fast, search-friendly sites and full web apps with accounts and a database behind them.</p><div class="chips"><span>React</span><span>Next.js</span><span>Supabase</span><span>SEO</span></div></div>
+        <div class="card reveal"><h4>Android apps</h4><p>Apps built in Flutter and published on Google Play, from the store listing to updates after launch.</p><div class="chips"><span>Flutter</span><span>Firebase</span><span>Google Play</span></div></div>
+        <div class="card reveal"><h4>Desktop apps</h4><p>Apps for Mac and Windows that sit in the menu bar or tray, work offline and keep data on the device.</p><div class="chips"><span>Electron</span><span>Swift</span><span>SwiftUI</span></div></div>
+        <div class="card reveal"><h4>AI features</h4><p>Assistants, coaching and smart search built into your product, working from your own data.</p><div class="chips"><span>Claude API</span><span>RAG</span><span>Edge Functions</span></div></div>
       </div>
     </div>
   </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <div class="mono">Contact</div>
-      <h2>Have a product to build? Let's talk.</h2>
-      <p>I'm open to freelance work and full-time roles building websites and Android apps. Email is the fastest way to reach me.</p>
-      <div class="actions">
-        <a class="btn primary" href="mailto:manikarthik@live.com">Email me</a>        <a class="btn" href="https://github.com/karthik07m" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/mani-karthik-bollimuntha-b30268b7/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </section>
-
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>© 2026 Mani Karthik Bollimuntha · Designed and built by hand.</span>
-    <a href="#top">Back to top ↑</a>
-  </div>
-</footer>
 
 
 <script>
 
   const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && (e.target.classList.add("in"), io.unobserve(e.target))), { threshold: .12 });
   document.querySelectorAll(".reveal").forEach(el => io.observe(el));
-
-  const nav = document.querySelector("nav"), menuBtn = nav.querySelector(".menu-btn");
-  const setMenu = open => { nav.classList.toggle("open", open); menuBtn.setAttribute("aria-expanded", open); };
-  menuBtn.onclick = () => setMenu(!nav.classList.contains("open"));
-  nav.querySelectorAll("ul a").forEach(a => a.addEventListener("click", () => setMenu(false)));
 </script>
 </body>
 </html>
