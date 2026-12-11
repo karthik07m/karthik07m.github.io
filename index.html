@@ -170,6 +170,9 @@
   .proj-name { font-weight: 900; font-stretch: 72%; text-transform: uppercase; font-size: clamp(30px, 2.6vw, 40px); line-height: .9; margin: 8px 0 10px; }
   .proj-desc { color: #cfcec6; font-size: 16px; }
   .proj-desc strong { color: var(--paper); font-weight: 600; }
+  .proj-stats { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 12px; margin-top: 16px; padding: 14px 0; border-block: 1px solid var(--line-d); }
+  .proj-stats b { display: block; font-weight: 900; font-stretch: 72%; font-size: clamp(26px, 2.2vw, 34px); line-height: 1; }
+  .proj-stats span { display: block; color: var(--muted-d); font-size: 10px; margin-top: 6px; }
   .tags { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 20px; }
   .tags li { font: 500 11px/1 "Geist Mono", monospace; letter-spacing: .06em; text-transform: uppercase; padding: 7px 10px; border-radius: 999px; border: 1px solid var(--line-d); color: #d8d7cf; }
   .proj .btn { margin-top: auto; align-self: start; }
@@ -302,7 +305,8 @@
             <div class="proj-body">
               <p class="proj-meta mono">01 / Website · 2025</p>
               <h3 class="proj-name">AppianVerse</h3>
-              <p class="proj-desc">An interview-prep website for developers who work with Appian, a business-software platform used by large companies and government agencies. It gets <strong>1,550–2,000 views a month</strong> through search, using SEO I set up and keep up myself. Visitors practise with real questions, flashcards and an AI mock interviewer.</p>
+              <p class="proj-desc">An interview-prep website for developers who work with Appian, a business-software platform used by large companies and government agencies. People find it through search, using SEO I set up and keep up myself, and practise with real questions, flashcards and an AI mock interviewer.</p>
+              <div class="proj-stats"><div><b class="accent">11m 42s</b><span class="mono">Avg. time per user</span></div><div><b>1.4K</b><span class="mono">Active users</span></div><div><b>32K</b><span class="mono">Page views</span></div></div>
               <ul class="tags"><li>Next.js</li><li>React</li><li>Supabase</li><li>SEO</li><li>AI (Claude)</li><li>Vercel</li></ul>
               <span class="btn solid">Visit website <span class="arr">↗</span></span>
             </div>
